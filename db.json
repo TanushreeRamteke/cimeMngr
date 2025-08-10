@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "Name": "tanu",
+      "age": 21,
+      "email": "tanutest@c.com",
+      "id": 1
+    },
+    {
+      "Name": "shivrajR",
+      "age": "50",
+      "email": "shivraj.com",
+      "id": 2
+    },
+    {
+      "Name": "abdc",
+      "age": "3",
+      "email": "adb",
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.heading{
+    color: green;
+}
+.img{
+    width:200px;
+}
+
+.card{
+   box-shadow:  1px 2px 3px black;  
+   width:220px;
+   margin:10px
+}
+
+.info{
+    margin:15px;
+    padding: 2px;
+}
+
+.text-wrap{
+    display: flex;
+    flex-wrap: wrap;
+}

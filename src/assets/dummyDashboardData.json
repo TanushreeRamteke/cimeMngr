@@ -1,0 +1,39 @@
+[
+{
+    "id": 1,
+    "movieTitle": "The Caine Mutiny Court-Martial",
+    "posterPath": "https:\/\/image.tmdb.org\/t\/p\/original\/jii0CWMcjFmCfrTXsRyMuwjlNY3.jpg",
+    "screen": "Screen 1",
+    "startTime": "2025-07-29T14:00:00Z",
+    "bookedSeats": 40,
+    "availableSeats": 60,
+    "showPrice": 72,
+    "vote_average": 7
+  },
+  {
+    "id": 2,
+    "movieTitle": "White Heat",
+    "posterPath": "https:\/\/image.tmdb.org\/t\/p\/original\/4ekAK25fz1FDzRUHuJs171uiVaI.jpg",
+    "screen": "Screen 2",
+    "startTime": "2025-07-29T17:00:00Z",
+    "bookedSeats": 50,
+    "availableSeats": 50,
+    "showPrice": 49,
+    "vote_average": 7,
+    "timestamp": "2025-07-28T10:00:00Z",
+    "totalBookings": 120
+  },
+  {
+    "id": 3,
+    "movieTitle": "Doomsday",
+    "posterPath": "https:\/\/image.tmdb.org\/t\/p\/original\/cKUmTyXgmhv8cMRCY9RYTKcAeTn.jpg",
+    "screen": "Screen 3",
+    "startTime": "2025-07-29T20:00:00Z",
+    "bookedSeats": 30,
+    "availableSeats": 70,
+    "showPrice": 90,
+    "vote_average": 7,
+    "timestamp": "2025-07-28T10:00:00Z",
+    "totalBookings": 120
+  }
+]

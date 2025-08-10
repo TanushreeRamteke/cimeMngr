@@ -1,0 +1,133 @@
+[
+  {
+    "booking_id": "BK20250728001",
+    "customer": {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "+1234567890"
+    },
+    "movie": {
+      "title": "The Adventures of Galaxy Man",
+      "language": "English",
+      "genre": "Action/Sci-Fi",
+      "cinema": "CineWorld Downtown",
+      "screen": "Screen 5",
+      "show_date": "2025-07-30",
+      "show_time": "18:45"
+    },
+    "seats": [
+      { "seat_number": "C5", "type": "Regular" },
+      { "seat_number": "C6", "type": "Regular" }
+    ],
+    "tickets": {
+      "regular": 2,
+      "vip": 0,
+      "total_price":"$98",
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Credit Card",
+      "transaction_id": "TXN89347234"
+    },
+    "booking_time": "2025-07-28T10:32:00Z"
+  },
+  {
+    "booking_id": "BK20250728002",
+    "customer": {
+      "name": "Emily Smith",
+      "email": "emily.smith@example.com",
+      "phone": "+1987456234"
+    },
+    "movie": {
+      "title": "Haunted Hills",
+      "language": "Hindi",
+      "genre": "Horror/Thriller",
+      "cinema": "PVR Cinemas, Mall Road",
+      "screen": "Screen 2",
+      "show_date": "2025-07-29",
+      "show_time": "21:00"
+    },
+    "seats": [
+      { "seat_number": "A1", "type": "VIP" },
+      { "seat_number": "A2", "type": "VIP" }
+    ],
+    "tickets": {
+      "regular": 3,
+      "vip": 2,
+      "total_price": "$49",
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "Pending",
+      "method": "UPI",
+      "transaction_id": "TXN47382938"
+    },
+    "booking_time": "2025-07-28T11:12:00Z"
+  },
+  {
+    "booking_id": "BK20250728003",
+    "customer": {
+      "name": "Carlos Mendes",
+      "email": "carlos.mendes@example.com",
+      "phone": "+5511987654321"
+    },
+    "movie": {
+      "title": "Rainforest Run",
+      "language": "Portuguese",
+      "genre": "Adventure",
+      "cinema": "CineRio Plaza",
+      "screen": "Screen 1",
+      "show_date": "2025-07-28",
+      "show_time": "16:00"
+    },
+    "seats": [
+      { "seat_number": "D3", "type": "Regular" }
+    ],
+    "tickets": {
+      "regular": 1,
+      "vip": 0,
+      "total_price": "$71",
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Debit Card",
+      "transaction_id": "TXN11223888"
+    },
+    "booking_time": "2025-07-28T09:25:00Z"
+  },
+  {
+    "booking_id": "BK20250728004",
+    "customer": {
+      "name": "Akira Tanaka",
+      "email": "akira.t@example.com",
+      "phone": "+819012345678"
+    },
+    "movie": {
+      "title": "Cherry Blossom Dreams",
+      "language": "Japanese",
+      "genre": "Romance/Drama",
+      "cinema": "Toho Cinemas Shibuya",
+      "screen": "Screen 7",
+      "show_date": "2025-07-31",
+      "show_time": "14:30"
+    },
+    "seats": [
+      { "seat_number": "B10", "type": "Regular" },
+      { "seat_number": "B11", "type": "Regular" }
+    ],
+    "tickets": {
+      "regular": 2,
+      "vip": 0,
+      "total_price": "$67",
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "PayPay",
+      "transaction_id": "TXN99887766"
+    },
+    "booking_time": "2025-07-28T12:45:00Z"
+  }
+]
