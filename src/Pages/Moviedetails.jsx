@@ -3,7 +3,7 @@ import { useNavigate, useParams } from "react-router-dom"
 import { data } from "../assets/data.json"
 import BlurCircle from "../Components/BlurCircle"
 import { Heart, PlayCircle, StarIcon } from "lucide-react"
-import DateSelect from "../Components/dateSelect"
+import DateSelect from "../Components/DateSelect"
 import MovieCard from "../Components/MovieCard"
 import LoadingAnimation from "../Components/LoadingAmination"
 
@@ -16,13 +16,13 @@ const Moviedetails = () => {
 
     const getShow = async () => {
         const show = data.find(show => show.movie_id === parseInt(id))
-        if(show){
+        if (show) {
             setShows({
-            movie: show,
+                movie: show,
 
-        })
+            })
         }
-        
+
     }
 
     useEffect(() => {
@@ -85,16 +85,16 @@ const Moviedetails = () => {
 
 
             {/* recommed movie */}
-           <p className="text-lg font-medium mt-20 mb-8 ml-37">You May Also Like</p>
-           <div className="flex flex-wrap max-sm:justify-center gap-8 ml-37">
-             {data.slice(0,3).map((movie,index)=>(
-                <MovieCard key={index} movie={movie}/>
-             ))}
-           </div>
-           <div className=" flex justify-center mt-20">
-               <button  onClick={()=>{navigate('/movies'); scrollTo(0,0)}} className="px-10 py-3 text-sm bg-primary hover:bg-primary-dull transition rounded-md
+            <p className="text-lg font-medium mt-20 mb-8 ml-37">You May Also Like</p>
+            <div className="flex flex-wrap max-sm:justify-center gap-8 ml-37">
+                {data.slice(0, 3).map((movie, index) => (
+                    <MovieCard key={index} movie={movie} />
+                ))}
+            </div>
+            <div className=" flex justify-center mt-20">
+                <button onClick={() => { navigate('/movies'); scrollTo(0, 0) }} className="px-10 py-3 text-sm bg-primary hover:bg-primary-dull transition rounded-md
                font-medium cursor-pointer">Show more</button>
-           </div>
+            </div>
 
 
         </div>
@@ -102,7 +102,7 @@ const Moviedetails = () => {
 
 
 
-    ) : <LoadingAnimation/>
+    ) : <LoadingAnimation />
 
 
 }
